@@ -2,11 +2,41 @@
   "projeto": "catraca",
   "observacao": "Status 'implementada_nao_avaliada': a avaliacao independente (agente com contexto separado) ainda NAO foi executada. Nenhum relatorio existe; ultimo_relatorio fica null ate a primeira avaliacao real.",
   "features": {
-    "F1": { "nome": "Contas e sessoes", "wave": 1, "status": "implementada_nao_avaliada", "ultimo_relatorio": null },
-    "F2": { "nome": "Eventos e gestao", "wave": 2, "status": "implementada_nao_avaliada", "ultimo_relatorio": null },
-    "F3": { "nome": "Vitrine e compra", "wave": 3, "status": "implementada_nao_avaliada", "ultimo_relatorio": null },
-    "F4": { "nome": "Gateway de pagamento simulado", "wave": 4, "status": "pendente", "ultimo_relatorio": null },
-    "F5": { "nome": "API de parceiros", "wave": 4, "status": "pendente", "ultimo_relatorio": null },
-    "F6": { "nome": "Check-in, cancelamento e painel", "wave": 4, "status": "pendente", "ultimo_relatorio": null }
+    "F1": {
+      "nome": "Contas e sessoes",
+      "wave": 1,
+      "status": "implementada_nao_avaliada",
+      "ultimo_relatorio": null
+    },
+    "F2": {
+      "nome": "Eventos e gestao",
+      "wave": 2,
+      "status": "implementada_nao_avaliada",
+      "ultimo_relatorio": null
+    },
+    "F3": {
+      "nome": "Vitrine e compra",
+      "wave": 3,
+      "status": "implementada_nao_avaliada",
+      "ultimo_relatorio": null
+    },
+    "F4": {
+      "nome": "Gateway de pagamento simulado",
+      "wave": 4,
+      "status": "implementada_nao_avaliada",
+      "ultimo_relatorio": null
+    },
+    "F5": {
+      "nome": "API de parceiros",
+      "wave": 4,
+      "status": "implementada_nao_avaliada",
+      "ultimo_relatorio": null
+    },
+    "F6": {
+      "nome": "Check-in, cancelamento e painel",
+      "wave": 4,
+      "status": "implementada_nao_avaliada",
+      "ultimo_relatorio": null
+    }
   }
 }
