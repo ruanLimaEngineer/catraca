@@ -1,0 +1,17 @@
+{
+  "name": "catraca",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Catraca: venda de ingressos para eventos pequenos (MVP).",
+  "main": "src/server.js",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/server.js",
+    "gates": "node scripts/gates.js",
+    "test": "node scripts/run-tests.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "11.8.1",
+    "express": "4.21.2"
+  }
+}
