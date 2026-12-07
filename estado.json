@@ -1,42 +1,48 @@
 {
   "projeto": "catraca",
-  "observacao": "Status 'implementada_nao_avaliada': a avaliacao independente (agente com contexto separado) ainda NAO foi executada. Nenhum relatorio existe; ultimo_relatorio fica null ate a primeira avaliacao real.",
+  "observacao": "Status 'implementada, verificada em execução, sem avaliação independente': o fluxo do avaliador foi executado de verdade em 2026-12-06 (commit 5e876fa), mas por quem implementou. A avaliação independente (agente com contexto separado) continua pendente; 'ultimo_relatorio' aponta para o relatório de VERIFICAÇÃO EM EXECUÇÃO, não para uma avaliação independente.",
   "features": {
     "F1": {
       "nome": "Contas e sessoes",
       "wave": 1,
-      "status": "implementada_nao_avaliada",
-      "ultimo_relatorio": null
+      "status": "implementada, verificada em execução, sem avaliação independente",
+      "ultimo_relatorio": "docs/verificacoes/execucao-2026-12-06.md",
+      "avaliacao_independente": false
     },
     "F2": {
       "nome": "Eventos e gestao",
       "wave": 2,
-      "status": "implementada_nao_avaliada",
-      "ultimo_relatorio": null
+      "status": "implementada, verificada em execução, sem avaliação independente",
+      "ultimo_relatorio": "docs/verificacoes/execucao-2026-12-06.md",
+      "avaliacao_independente": false
     },
     "F3": {
       "nome": "Vitrine e compra",
       "wave": 3,
-      "status": "implementada_nao_avaliada",
-      "ultimo_relatorio": null
+      "status": "implementada, verificada em execução, sem avaliação independente",
+      "ultimo_relatorio": "docs/verificacoes/execucao-2026-12-06.md",
+      "avaliacao_independente": false
     },
     "F4": {
       "nome": "Gateway de pagamento simulado",
       "wave": 4,
-      "status": "implementada_nao_avaliada",
-      "ultimo_relatorio": null
+      "status": "implementada, verificada em execução, sem avaliação independente",
+      "ultimo_relatorio": "docs/verificacoes/execucao-2026-12-06.md",
+      "avaliacao_independente": false
     },
     "F5": {
       "nome": "API de parceiros",
       "wave": 4,
-      "status": "implementada_nao_avaliada",
-      "ultimo_relatorio": null
+      "status": "implementada, verificada em execução, sem avaliação independente",
+      "ultimo_relatorio": "docs/verificacoes/execucao-2026-12-06.md",
+      "avaliacao_independente": false
     },
     "F6": {
       "nome": "Check-in, cancelamento e painel",
       "wave": 4,
-      "status": "implementada_nao_avaliada",
-      "ultimo_relatorio": null
+      "status": "implementada, verificada em execução, sem avaliação independente",
+      "ultimo_relatorio": "docs/verificacoes/execucao-2026-12-06.md",
+      "avaliacao_independente": false
     }
   }
 }

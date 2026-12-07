@@ -3,8 +3,10 @@
 MVP construído em modo agente a partir do brief da fundadora (regras R01–R13). Stack: **Node 20 + Express +
 SQLite (better-sqlite3)**, tudo em Docker.
 
-> **Status honesto:** todas as features estão **implementadas, mas ainda não avaliadas** por um agente
-> independente e o fluxo do avaliador ainda não foi executado de ponta a ponta. Veja
+> **Status honesto:** todas as features estão **implementadas e verificadas em execução** (fluxo do avaliador
+> passos 1–17 executado em 2026-12-06 contra um banco novo: **67/67 verificações**, gates aprovados), mas **ainda
+> sem avaliação independente** por agente de contexto separado: a verificação foi feita por quem implementou.
+> Veja [docs/verificacoes/execucao-2026-12-06.md](docs/verificacoes/execucao-2026-12-06.md),
 > [docs/avaliacoes/README.md](docs/avaliacoes/README.md) e [estado.json](estado.json).
 
 ## Como rodar
@@ -13,6 +15,7 @@ Pré-requisitos: Docker e Docker Compose (e Git).
 ./scripts/up.sh      # build + sobe + seed automática (pode rodar várias vezes)
 ./scripts/down.sh    # derruba tudo que a subida iniciou (o volume de dados é mantido)
 ./scripts/gates.sh   # gates: sintaxe, isolamento de features, estado.json e testes automatizados
+node scripts/fluxo-avaliador.js   # fluxo do avaliador (passos 2–16, ~2 min; produto já no ar)
 ```
 Sem Docker (opcional): `npm ci && npm run gates` e `npm start`.
 
@@ -36,7 +39,8 @@ O gateway de pagamento é simulado (nenhuma chave real): finais `0001`/`0003` ap
 - Por feature (spec, plano e contrato): [F1](docs/features/F1-contas) · [F2](docs/features/F2-eventos) ·
   [F3](docs/features/F3-vitrine-compra) · [F4](docs/features/F4-gateway) · [F5](docs/features/F5-api-parceiros) ·
   [F6](docs/features/F6-checkin-cancelamento-painel)
-- Relatórios de avaliação: [docs/avaliacoes/](docs/avaliacoes) (**nenhum ainda**)
+- Relatórios de avaliação independente: [docs/avaliacoes/](docs/avaliacoes) (**nenhum ainda**)
+- Verificação em execução (não independente): [docs/verificacoes/](docs/verificacoes)
 - Estado do projeto: [estado.json](estado.json)
 - AGENTS.md: [AGENTS.md](AGENTS.md) (CLAUDE.md aponta para ele)
 - **PRs da wave paralela (F4, F5, F6):**
@@ -58,6 +62,8 @@ O gateway de pagamento é simulado (nenhuma chave real): finais `0001`/`0003` ap
   uma feature de importar outra. É o que permitiu F4, F5 e F6 em branches paralelas sem conflito de merge.
   A página de gestão (F2) expõe seções plugáveis que F6 preenche.
 - **Avaliação independente:** a regra do desafio é que quem implementa não avalia. Por isso **não há relatórios
-  fabricados**: a avaliação deve ser feita por outra sessão/agente seguindo cada `contrato.md`.
-- **Limitações conhecidas:** nada foi executado (build, testes ou fluxo do avaliador) durante a escrita; fuso fixo
+  de avaliação fabricados**: a avaliação deve ser feita por outra sessão/agente seguindo cada `contrato.md`. O que existe é
+  uma verificação em execução feita pelo implementador, identificada como tal.
+- **Compose:** o nome do projeto é fixado (`name: catraca`) para não colidir com outros projetos de mesma pasta.
+- **Limitações conhecidas:** sem avaliação independente; verificação só por HTTP (sem navegador real); fuso fixo
   em −03:00; histórico de sessões sem expiração.
