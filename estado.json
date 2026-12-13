@@ -1,48 +1,60 @@
 {
   "projeto": "catraca",
-  "observacao": "Status 'implementada, verificada em execução, sem avaliação independente': o fluxo do avaliador foi executado de verdade em 2026-12-06 (commit 5e876fa), mas por quem implementou. A avaliação independente (agente com contexto separado) continua pendente; 'ultimo_relatorio' aponta para o relatório de VERIFICAÇÃO EM EXECUÇÃO, não para uma avaliação independente.",
+  "observacao": "Todas as features concluídas e aprovadas por avaliação independente em 2026-12-13 (subagente de contexto vazio, commit avaliado 7218fe1). 'ultimo_relatorio' aponta para o relatório de avaliação mais recente de cada feature. Fluxo do avaliador (passos 1–17): docs/avaliacoes/fluxo-avaliador-2026-12-13.md.",
   "features": {
     "F1": {
       "nome": "Contas e sessoes",
       "wave": 1,
-      "status": "implementada, verificada em execução, sem avaliação independente",
-      "ultimo_relatorio": "docs/verificacoes/execucao-2026-12-06.md",
-      "avaliacao_independente": false
+      "status": "concluída",
+      "ultimo_relatorio": "docs/features/F1-contas/avaliacoes/avaliacao-2026-12-13.md",
+      "avaliacao_independente": true,
+      "veredito": "APROVADA",
+      "commit_avaliado": "7218fe1"
     },
     "F2": {
       "nome": "Eventos e gestao",
       "wave": 2,
-      "status": "implementada, verificada em execução, sem avaliação independente",
-      "ultimo_relatorio": "docs/verificacoes/execucao-2026-12-06.md",
-      "avaliacao_independente": false
+      "status": "concluída",
+      "ultimo_relatorio": "docs/features/F2-eventos/avaliacoes/avaliacao-2026-12-13.md",
+      "avaliacao_independente": true,
+      "veredito": "APROVADA",
+      "commit_avaliado": "7218fe1"
     },
     "F3": {
       "nome": "Vitrine e compra",
       "wave": 3,
-      "status": "implementada, verificada em execução, sem avaliação independente",
-      "ultimo_relatorio": "docs/verificacoes/execucao-2026-12-06.md",
-      "avaliacao_independente": false
+      "status": "concluída",
+      "ultimo_relatorio": "docs/features/F3-vitrine-compra/avaliacoes/avaliacao-2026-12-13.md",
+      "avaliacao_independente": true,
+      "veredito": "APROVADA",
+      "commit_avaliado": "7218fe1"
     },
     "F4": {
       "nome": "Gateway de pagamento simulado",
       "wave": 4,
-      "status": "implementada, verificada em execução, sem avaliação independente",
-      "ultimo_relatorio": "docs/verificacoes/execucao-2026-12-06.md",
-      "avaliacao_independente": false
+      "status": "concluída",
+      "ultimo_relatorio": "docs/features/F4-gateway/avaliacoes/avaliacao-2026-12-13.md",
+      "avaliacao_independente": true,
+      "veredito": "APROVADA",
+      "commit_avaliado": "7218fe1"
     },
     "F5": {
       "nome": "API de parceiros",
       "wave": 4,
-      "status": "implementada, verificada em execução, sem avaliação independente",
-      "ultimo_relatorio": "docs/verificacoes/execucao-2026-12-06.md",
-      "avaliacao_independente": false
+      "status": "concluída",
+      "ultimo_relatorio": "docs/features/F5-api-parceiros/avaliacoes/avaliacao-2026-12-13.md",
+      "avaliacao_independente": true,
+      "veredito": "APROVADA",
+      "commit_avaliado": "7218fe1"
     },
     "F6": {
       "nome": "Check-in, cancelamento e painel",
       "wave": 4,
-      "status": "implementada, verificada em execução, sem avaliação independente",
-      "ultimo_relatorio": "docs/verificacoes/execucao-2026-12-06.md",
-      "avaliacao_independente": false
+      "status": "concluída",
+      "ultimo_relatorio": "docs/features/F6-checkin-cancelamento-painel/avaliacoes/avaliacao-2026-12-13.md",
+      "avaliacao_independente": true,
+      "veredito": "APROVADA",
+      "commit_avaliado": "7218fe1"
     }
   }
 }

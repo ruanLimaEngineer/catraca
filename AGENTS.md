@@ -21,11 +21,11 @@ Venda de ingressos para eventos pequenos. Node 20 + Express + SQLite (better-sql
 4. Transições de status do ingresso só por `UPDATE ... WHERE status = '<origem>'` (resposta tardia do gateway não pode sobrescrever cancelamento).
 5. Não commitar segredos nem o diretório `data/`.
 6. Feature nova ou alterada: atualize spec/plano/contrato em `docs/features/` e o `estado.json`.
-7. Quem implementou NÃO avalia: avaliações ficam em `docs/avaliacoes/` e são feitas por outra sessão/agente.
+7. Quem implementou NÃO avalia: avaliações são feitas por outra sessão/agente e ficam em `docs/features/<feature>/avaliacoes/` (índice e fluxo do avaliador em `docs/avaliacoes/`); relatório commitado nunca é editado.
 
 ## Mapa dos artefatos
 - PRD: `docs/PRD.md`
 - Por feature (`F1`..`F6`): `docs/features/F?-*/{spec,plano,contrato}.md`
-- Relatórios de avaliação: `docs/avaliacoes/` (ver README da pasta)
+- Relatórios de avaliação: `docs/features/<feature>/avaliacoes/` (índice em `docs/avaliacoes/README.md`)
 - Estado do projeto: `estado.json`
 - Código: `src/` · Testes: `test/`

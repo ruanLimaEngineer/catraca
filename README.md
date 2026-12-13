@@ -3,11 +3,9 @@
 MVP construído em modo agente a partir do brief da fundadora (regras R01–R13). Stack: **Node 20 + Express +
 SQLite (better-sqlite3)**, tudo em Docker.
 
-> **Status honesto:** todas as features estão **implementadas e verificadas em execução** (fluxo do avaliador
-> passos 1–17 executado em 2026-12-06 contra um banco novo: **67/67 verificações**, gates aprovados), mas **ainda
-> sem avaliação independente** por agente de contexto separado: a verificação foi feita por quem implementou.
-> Veja [docs/verificacoes/execucao-2026-12-06.md](docs/verificacoes/execucao-2026-12-06.md),
-> [docs/avaliacoes/README.md](docs/avaliacoes/README.md) e [estado.json](estado.json).
+> **Status:** todas as features (F1–F6) estão **concluídas e aprovadas por avaliação independente** em 2026-12-13
+> (subagente de contexto vazio, clone limpo, commit `7218fe1`): 61/61 itens dos contratos e Fluxo do avaliador
+> passos 1–17 aprovados. Veja [docs/avaliacoes/README.md](docs/avaliacoes/README.md) e [estado.json](estado.json).
 
 ## Como rodar
 Pré-requisitos: Docker e Docker Compose (e Git).
@@ -39,7 +37,14 @@ O gateway de pagamento é simulado (nenhuma chave real): finais `0001`/`0003` ap
 - Por feature (spec, plano e contrato): [F1](docs/features/F1-contas) · [F2](docs/features/F2-eventos) ·
   [F3](docs/features/F3-vitrine-compra) · [F4](docs/features/F4-gateway) · [F5](docs/features/F5-api-parceiros) ·
   [F6](docs/features/F6-checkin-cancelamento-painel)
-- Relatórios de avaliação independente: [docs/avaliacoes/](docs/avaliacoes) (**nenhum ainda**)
+- Relatórios de avaliação independente (um por feature, dentro da pasta da feature em `avaliacoes/`):
+  [F1](docs/features/F1-contas/avaliacoes/avaliacao-2026-12-13.md) ·
+  [F2](docs/features/F2-eventos/avaliacoes/avaliacao-2026-12-13.md) ·
+  [F3](docs/features/F3-vitrine-compra/avaliacoes/avaliacao-2026-12-13.md) ·
+  [F4](docs/features/F4-gateway/avaliacoes/avaliacao-2026-12-13.md) ·
+  [F5](docs/features/F5-api-parceiros/avaliacoes/avaliacao-2026-12-13.md) ·
+  [F6](docs/features/F6-checkin-cancelamento-painel/avaliacoes/avaliacao-2026-12-13.md) ·
+  [Fluxo do avaliador 1–17](docs/avaliacoes/fluxo-avaliador-2026-12-13.md) — índice em [docs/avaliacoes/](docs/avaliacoes)
 - Verificação em execução (não independente): [docs/verificacoes/](docs/verificacoes)
 - Estado do projeto: [estado.json](estado.json)
 - AGENTS.md: [AGENTS.md](AGENTS.md) (CLAUDE.md aponta para ele)
@@ -61,9 +66,11 @@ O gateway de pagamento é simulado (nenhuma chave real): finais `0001`/`0003` ap
 - **Features isoladas:** cada feature é uma pasta em `src/features/NN-*`, carregada automaticamente; o gate G2 proíbe
   uma feature de importar outra. É o que permitiu F4, F5 e F6 em branches paralelas sem conflito de merge.
   A página de gestão (F2) expõe seções plugáveis que F6 preenche.
-- **Avaliação independente:** a regra do desafio é que quem implementa não avalia. Por isso **não há relatórios
-  de avaliação fabricados**: a avaliação deve ser feita por outra sessão/agente seguindo cada `contrato.md`. O que existe é
-  uma verificação em execução feita pelo implementador, identificada como tal.
+- **Avaliação isolada do implementador:** quem implementou não avaliou. A avaliação foi feita por um subagente novo
+  do Claude Code, de contexto vazio, que partiu de um clone limpo do GitHub, leu só README, AGENTS.md, enunciado e os
+  contratos, exercitou cada item por comando/HTTP (com as esperas reais do gateway) e só podia criar relatórios — sem
+  alterar código, testes, contratos ou estado. Cada relatório é um arquivo novo em um único commit; o `estado.json`
+  foi atualizado depois, em commit separado, apontando para eles.
 - **Compose:** o nome do projeto é fixado (`name: catraca`) para não colidir com outros projetos de mesma pasta.
-- **Limitações conhecidas:** sem avaliação independente; verificação só por HTTP (sem navegador real); fuso fixo
+- **Limitações conhecidas:** verificação só por HTTP (sem navegador real); fuso fixo
   em −03:00; histórico de sessões sem expiração.
